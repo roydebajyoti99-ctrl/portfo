@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio and CV website">
+  <title>Debajyoti Roy — Portfolio & CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="mobile-header">
+    <a class="brand" href="#portfolio"><span class="brand-mark">A</span> DEBAJYOTI ROY</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Main navigation">
+    <a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#work">Work</a><a href="#resume">CV / Resume</a><a href="#contact">Contact</a>
+  </nav>
+
+  <main class="split-layout">
+    <!-- LEFT: portfolio page -->
+    <section class="panel portfolio-panel" id="portfolio" aria-label="Portfolio">
+      <div class="portfolio-scroll">
+        <div class="hero">
+          <nav class="desktop-nav">
+            <a class="brand" href="#portfolio"><span class="brand-mark">D</span> DEBAJYOTI ROY</a>
+            <div class="nav-links">
+              <a href="#about">About</a><a href="#work">My Work</a><a href="#contact">Contact</a>
+            </div>
+            <a class="nav-cta" href="mailto:hello@example.com">LET'S TALK ↗</a>
+          </nav>
+          <div class="hero-content">
+            <div class="hero-copy">
+              <p class="eyebrow light">DESIGNER · CREATIVE THINKER · PROBLEM SOLVER</p>
+              <h1>Hi, I'm <span>Debajyoti Roy.</span><br><em>Freelancer</em><br>Designer.</h1>
+              <p class="hero-description">I create thoughtful digital experiences and clean, useful designs that help people and businesses move forward.</p>
+              <div class="hero-actions"><a class="button button-mint" href="#contact">Hire me <span>↗</span></a><a class="button button-outline" href="#work">View portfolio</a></div>
+            </div>
+            <div class="hero-portrait">
+              <div class="portrait-glow"></div>
+              <div class="portrait-placeholder"><img class="hero-portrait-image" src="portrait.webp" alt="Portrait of Debajyoti Roy"></div>
+              <div class="portrait-caption">AVAILABLE FOR SELECT PROJECTS <span>●</span></div>
+            </div>
+          </div>
+          <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+        </div>
+
+        <section class="about-section section-pad" id="about">
+          <div class="section-kicker">01 — A LITTLE ABOUT ME</div>
+          <div class="about-grid">
+            <div class="about-photo"><img class="about-photo-image" src="about-portrait.webp" alt="Portrait of Debajyoti Roy"><span>CREATIVE MIND. PRACTICAL APPROACH.</span></div>
+            <div class="about-copy">
+              <p class="eyebrow">WHO I AM</p>
+              <h2>A curious mind with a passion for <span>good design.</span></h2>
+              <p>I'm a multidisciplinary designer who enjoys turning complex ideas into simple, engaging experiences. I care about the details, the people using the product, and the story behind every project.</p>
+              <p>When I'm not designing, you'll find me learning something new, exploring new places, or collecting inspiration.</p>
+              <a class="text-link" href="about.html">More about me <span>↗</span></a>
+            </div>
+          </div>
+        </section>
+        <section class="work-section section-pad" id="work">
+          <div class="section-heading">
+            <div><div class="section-kicker">02 — SELECTED PROJECTS</div><h2>My recent <span>work.</span></h2></div>
+            <a class="text-link" href="#contact">Have a project? ↗</a>
+          </div>
+          <div class="project-grid">
+            <a class="project-card project-one" href="projects/north-studio.html" aria-label="Explore the North Studio project"><div class="project-art art-one"><span>BRAND / IDENTITY</span><b>Make a mark<br>that matters.</b></div><div class="project-meta"><div><h3>Logo &amp; Brand Identity</h3><p>Personal design project</p></div><span>↗</span></div></a>
+            <a class="project-card project-two" href="projects/forma-living.html" aria-label="Explore the Forma Living project"><div class="project-art art-two"><span>FORMA</span><b>Objects for<br>everyday living.</b></div><div class="project-meta"><div><h3>Forma Living</h3><p>Web design · 2025</p></div><span>↗</span></div></a>
+            <a class="project-card project-three" href="projects/good-days.html" aria-label="Explore the Good Days project"><div class="project-art art-three"><span>PORTFOLIO / WEB</span><b>Design meets<br>function.</b></div><div class="project-meta"><div><h3>Portfolio Website</h3><p>Web design &amp; development · 2026</p></div><span>↗</span></div></a>
+            <a class="project-card project-four" href="projects/mono-type.html" aria-label="Explore the Mono Type project"><div class="project-art art-four"><span>TYPE / STUDY</span><b>Type with<br>a point of view.</b></div><div class="project-meta"><div><h3>Typography Exploration</h3><p>Personal design exploration</p></div><span>↗</span></div></a>
+          </div>
+        </section>
+        <section class="contact-section section-pad" id="contact">
+          <div class="section-kicker">03 — LET'S WORK TOGETHER</div>
+          <h2>Have a good project<br>in <em>mind?</em></h2>
+          <p>Tell me a little about it. I'd love to hear what you're building.</p>
+          <div class="contact-email-row"><a class="button button-mint" href="mailto:roy.debajyoti99@gmail.com">roy.debajyoti99@gmail.com <span>↗</span></a><button class="copy-email-button" type="button" data-copy-email="roy.debajyoti99@gmail.com" aria-label="Copy email address" title="Copy email address">▢</button></div>
+          <footer><span>© 2026 Debajyoti Roy</span><span>DESIGNED WITH INTENTION</span></footer>
+        </section>
+      </div>
+    </section>
+
+    <!-- RIGHT: CV page -->
+    <aside class="panel resume-panel" id="resume" aria-label="CV and resume">
+      <div class="resume-scroll">
+        <section class="resume-intro">
+          <div class="resume-topline"><span>CURRICULUM VITAE</span><span>2026 EDITION</span></div>
+          <div class="resume-profile">
+            <div><p class="eyebrow">HELLO, I'M</p><h2>Debajyoti<br>Roy<span>.</span></h2><p class="resume-role">LOGO DESIGNER &<br>ASPIRING BACKEND DEVELOPER</p></div>
+            <div class="resume-avatar"><img src="cv-portrait.webp" alt="Portrait of Debajyoti Roy"></div>
+          </div>
+          <div class="resume-stats">
+            <div><strong>01<span>+</span></strong><small>YEARS OF EXPERIENCE</small></div>
+            <div><strong>16</strong><small>PROJECTS DONE</small></div>
+            <div><strong>5</strong><small>HAPPY CLIENTS</small></div>
+          </div>
+        </section>
+        <section class="resume-block">
+          <div class="resume-heading"><span>01</span><h3>Profile</h3></div>
+          <p class="resume-body">Creative and detail-oriented designer with experience building intuitive websites, digital products, and brand experiences. Comfortable collaborating across teams, solving problems, and taking projects from idea to launch.</p>
+        </section>
+        <section class="resume-block">
+          <div class="resume-heading"><span>02</span><h3>Education</h3></div>
+          <div class="timeline-item"><div class="timeline-date">2015</div><div><h4>Chakdaha Ramlal Academy</h4><p class="company">Secondary Education</p><p>64 %</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2017</div><div><h4>Chakdaha Bapuji Vidyamandir</h4><p class="company">Higher Secondary Education . Science</p><p>52 %</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2018</div><div><h4>Youth Computer Training</h4><p class="company">Diploma In Infomation Technology & Application . Excel . Visual Basic . DBMS . Internet</p><p>82 %.</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2021</div><div><h4>N S O U</h4><p class="company">Bachelor in Science . Zoology</p><p>67 %.</p></div></div>
+        </section>
+        <section class="resume-block">
+          <div class="resume-heading"><span>03</span><h3>Experience</h3></div>
+          <div class="timeline-item"><div class="timeline-date">2023 — 2025</div><div><h4>Freelancing </h4><p class="company">Fiverr</p><p>Freelance Graphics & Basic Web Designer. Focused on visual communication and interactive media.</p></div></div>
+        </section>
+        <section class="resume-block skills-block">
+          <div class="resume-heading"><span>04</span><h3>Skills & Tools</h3></div>
+          <div class="skill-list"><span>Branding / Logo Design</span><span>Signature Design
+          </span><span>Python</span><span>SQL</span><span>HTML & CSS</span><span>JavaScript</span><span>Fiverr</span><span>Responsive Design</span><span>Canva</span><span>Wireframing</span><span>Prototyping</span><span>SEO</span></div>
+        </section>
+        <section class="resume-block resume-contact">
+          <div class="resume-heading"><span>05</span><h3>Get in touch</h3></div>
+          <div class="contact-details"><p><small>EMAIL</small><a href="mailto:roy.debajyoti99@gmail.com">roy.debajyoti99@gmail.com</a><button class="copy-email-button copy-email-button-small" type="button" data-copy-email="roy.debajyoti99@gmail.com" aria-label="Copy email address" title="Copy email address">Copy email</button></p><p><small>PHONE</small><a href="tel:+91810117652">+91 810117652</a></p><p><small>LOCATION</small><span>Chakdaha, West Bengal</span></p><p><small>WEBSITE</small><a href="#portfolio">debajyotiroy.design</a></p></div>
+          <a class="download-button" href="#" id="printResume">PRINT / SAVE CV <span>↗</span></a>
+        </section>
+        <footer class="resume-footer"><span>Debajyoti Roy — Portfolio & CV</span><span>THANK YOU FOR READING</span></footer>
+      </div>
+    </aside>
+  </main>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+  <div class="interaction-toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
